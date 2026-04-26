@@ -1,0 +1,13 @@
+streamlit
+pandas
+matplotlib
+seaborn
+numpy
+scipy
+scikit-learn
+optuna
+plotly
+torch
+torchvision
+transformers
+pillow
